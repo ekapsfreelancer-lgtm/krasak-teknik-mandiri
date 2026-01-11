@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Krasak Teknik Mandiri | Tralis & Furniture</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Krasak Teknik Mandiri</h1>
+    <p>KTM | Tralis • Pagar • Kanopi • Furniture</p>
+</header>
+
+<nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#pesan">Pemesanan</a>
+    <a href="#kontak">Kontak</a>
+</nav>
+
+<section class="hero">
+    <h2>Kuat Dalam Konstruksi<br>Elegan Dalam Desain</h2>
+    <p>Melayani wilayah Jepara & sekitarnya</p>
+    <a class="btn" href="https://wa.me/62895605275072">Chat WhatsApp</a>
+</section>
+
+<section id="tentang">
+    <h2>Tentang Kami</h2>
+    <p>
+        <strong>Krasak Teknik Mandiri (KTM)</strong> adalah bengkel tralis dan furniture
+        yang berlokasi di Krasak, Bangsri, Jepara. Kami mengutamakan kekuatan,
+        kerapian, dan desain elegan untuk setiap pekerjaan.
+    </p>
+</section>
+
+<section id="layanan" class="dark">
+    <h2>Layanan Kami</h2>
+    <div class="grid">
+        <div>Tralis Jendela & Pintu</div>
+        <div>Pagar Besi & Stainless</div>
+        <div>Kanopi</div>
+        <div>Railing Tangga</div>
+        <div>Furniture Besi & Kayu</div>
+        <div>Custom Sesuai Pesanan</div>
+    </div>
+</section>
+
+<section id="galeri">
+    <h2>Galeri Pekerjaan</h2>
+    <div class="galeri">
+        <img src="img/galeri1.jpg" alt="Pekerjaan KTM">
+        <img src="img/galeri2.jpg" alt="Pekerjaan KTM">
+        <img src="img/galeri3.jpg" alt="Pekerjaan KTM">
+    </div>
+</section>
+
+<section id="pesan" class="dark">
+    <h2>Form Pemesanan</h2>
+    <form>
+        <input type="text" placeholder="Nama" required>
+        <input type="text" placeholder="Alamat">
+        <textarea placeholder="Jenis Pekerjaan"></textarea>
+        <button type="submit">Kirim</button>
+    </form>
+    <p class="note">*Form ini contoh, bisa diarahkan ke WhatsApp</p>
+</section>
+
+<section id="kontak">
+    <h2>Kontak Kami</h2>
+    <p>📍 Krasak, Bangsri, Jepara</p>
+    <p>📞 WhatsApp: <strong>0895 6052 75072</strong></p>
+</section>
+
+<footer>
+    <p>© 2026 Krasak Teknik Mandiri</p>
+</footer>
+
+<!-- WhatsApp Floating -->
+<a href="https://wa.me/62895605275072" class="wa-float">💬</a>
+
+</body>
+</html>
